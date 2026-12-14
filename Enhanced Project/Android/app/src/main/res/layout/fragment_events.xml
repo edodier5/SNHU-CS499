@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/events"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_grey"
+    android:backgroundTint="@color/app_grey"
+    android:foregroundTint="@color/app_grey"
+    android:orientation="vertical"
+    tools:context=".activities.MainActivity">
+
+    <!-- CardView SMS Notification Pop Up-->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardViewNotificationScreen"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:cardBackgroundColor="@color/app_blue"
+        app:cardElevation="15dp"
+        app:layout_constraintHeight_percent="0.8"
+        app:layout_constraintWidth_percent="0.978"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:cardCornerRadius="50dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageButton
+                android:id="@+id/imageButtonExitNotificationScreen"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="30dp"
+                android:background="@color/clear"
+                app:tint="@color/app_grey"
+                android:scaleX="1.5"
+                android:scaleY="1.5"
+                app:layout_constraintWidth_percent="0.1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@android:drawable/ic_menu_close_clear_cancel" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/switchNotificationsToggle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/notification_switch"
+                android:textAlignment="center"
+                android:textColor="@color/app_grey"
+                android:textSize="18sp"
+                app:layout_constraintWidth_percent="0.9"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/imageButtonExitNotificationScreen"
+                app:thumbTint="@color/app_grey" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/textViewEventsPageLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/eventScreen_header"
+        android:textAlignment="center"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="@color/app_blue"
+        app:layout_constraintEnd_toStartOf="@id/imageButtonNotifications"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/viewVisualBarEvents" />
+
+    <ImageButton
+        android:id="@+id/imageButtonNotifications"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/clear"
+        android:scaleX="1.5"
+        android:scaleY="1.5"
+        app:tint="@color/app_blue"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/textViewEventsPageLabel"
+        app:layout_constraintTop_toTopOf="@id/textViewEventsPageLabel"
+        app:layout_constraintBottom_toBottomOf="@id/textViewEventsPageLabel"
+        app:srcCompat="@drawable/icon_notification"/>
+
+    <View
+        android:id="@+id/viewVisualBarEvents"
+        android:layout_width="0dp"
+        android:layout_height="3dp"
+        android:layout_marginTop="10dp"
+        android:background="@color/app_blue"
+        app:layout_constraintWidth_percent="0.95"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewEventsPageLabel" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewEventsDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:padding="5dp"
+        tools:listitem="@layout/recycler_view_event"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/viewVisualBarEvents" />
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

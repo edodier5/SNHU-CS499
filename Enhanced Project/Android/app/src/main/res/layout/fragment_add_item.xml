@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/add_item"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_grey">
+
+    <EditText
+        android:id="@+id/editTextNewItemName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:maxLength="25"
+        android:inputType="text"
+        android:textSize="30sp"
+        android:hint="@string/itemName_text"
+        android:textColor="@color/app_blue"
+        android:textColorHint="@color/app_blue"
+        android:backgroundTint="@color/app_blue"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.1" />
+
+    <EditText
+        android:id="@+id/editTextItemQuantity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:maxLength="4"
+        android:inputType="number"
+        android:textSize="30sp"
+        android:hint="@string/itemQuantity_text"
+        android:textColor="@color/app_blue"
+        android:textColorHint="@color/app_blue"
+        android:backgroundTint="@color/app_blue"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toStartOf="@+id/editTextNewItemName"
+        app:layout_constraintTop_toBottomOf="@+id/editTextNewItemName"
+        app:layout_constraintVertical_bias="0" />
+
+    <EditText
+        android:id="@+id/editTextItemPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        android:textSize="30sp"
+        android:hint="@string/itemPrice_text"
+        android:textColor="@color/app_blue"
+        android:textColorHint="@color/app_blue"
+        android:backgroundTint="@color/app_blue"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toStartOf="@+id/editTextItemQuantity"
+        app:layout_constraintTop_toBottomOf="@+id/editTextItemQuantity"
+        app:layout_constraintVertical_bias="0" />
+
+    <EditText
+        android:id="@+id/editTextItemDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:maxLength="100"
+        android:inputType="text"
+        android:textSize="30sp"
+        android:hint="@string/itemDescription_text"
+        android:textColor="@color/app_blue"
+        android:textColorHint="@color/app_blue"
+        android:backgroundTint="@color/app_blue"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toStartOf="@+id/editTextItemPrice"
+        app:layout_constraintTop_toBottomOf="@+id/editTextItemPrice"
+        app:layout_constraintVertical_bias="0" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonSubmitNewItem"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/submitItem_button"
+        android:textStyle="bold"
+        android:textColor="@color/app_grey"
+        app:layout_constraintWidth_percent="0.9"
+        app:backgroundTint="@color/app_blue"
+        app:cornerRadius="16dp"
+        app:elevation="10dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.85"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

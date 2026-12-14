@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/inventory"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_grey"
+    android:backgroundTint="@color/app_grey"
+    android:foregroundTint="@color/app_grey"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textViewInventoryNameLabel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/inventoryName_text"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="@color/app_blue"
+        app:layout_constraintWidth_percent="0.95"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/textViewInventoryOwner"/>
+
+    <TextView
+        android:id="@+id/textViewInventoryOwner"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/inventoryOwner_Text"
+        android:textSize="20sp"
+        android:textColor="@color/app_blue"
+        app:layout_constraintWidth_percent="0.95"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewInventoryNameLabel"
+        app:layout_constraintBottom_toTopOf="@id/textViewInventoryUserCount" />
+
+    <TextView
+        android:id="@+id/textViewInventoryUserCount"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/inventoryUsers_text"
+        android:textSize="20sp"
+        android:textColor="@color/app_blue"
+        app:layout_constraintWidth_percent="0.95"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewInventoryOwner"
+        app:layout_constraintBottom_toTopOf="@id/textViewInventoryItemCount" />
+
+    <TextView
+        android:id="@+id/textViewInventoryItemCount"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/inventoryTotalItems_text"
+        android:textColor="@color/app_blue"
+        android:textSize="20sp"
+        app:layout_constraintWidth_percent="0.95"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewInventoryUserCount"
+        app:layout_constraintBottom_toTopOf="@id/textViewInventoryTimestamp" />
+
+    <TextView
+        android:id="@+id/textViewInventoryTimestamp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/inventoryLastUpdated_text"
+        android:textColor="@color/app_blue"
+        android:textSize="20sp"
+        app:layout_constraintWidth_percent="0.95"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewInventoryItemCount"
+        app:layout_constraintBottom_toTopOf="@id/viewVisualBarInventory" />
+
+    <ImageButton
+        android:id="@+id/imageButtonFilters"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:background="@color/clear"
+        android:scaleX="1.5"
+        android:scaleY="1.5"
+        app:tint="@color/app_blue"
+        android:enabled="false"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.9"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/icon_filter"/>
+
+    <View
+        android:id="@+id/viewVisualBarInventory"
+        android:layout_width="0dp"
+        android:layout_height="3dp"
+        android:layout_marginTop="10dp"
+        android:background="@color/app_blue"
+        app:layout_constraintWidth_percent="0.95"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewInventoryTimestamp" />
+
+    <GridView
+        android:id="@+id/gridViewInventoryDisplay"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:numColumns="2"
+        android:verticalSpacing="20dp"
+        android:horizontalSpacing="20dp"
+        android:gravity="center"
+        tools:listitem="@layout/grid_view_inventory_item"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/viewVisualBarInventory" >
+    </GridView>
+</androidx.constraintlayout.widget.ConstraintLayout>

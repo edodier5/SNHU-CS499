@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">InventoryApp</string>
+    <string name="edit_button">Edit</string>
+    <string name="login_button">Login</string>
+    <string name="create_button">Create</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="createAccount_button">Create Account</string>
+    <string name="username_text">Username</string>
+    <string name="password_text">Password</string>
+    <string name="nameHint_text">First and Last Name</string>
+    <string name="emailHint_text">Email</string>
+    <string name="phoneHint_text">Phone Number</string>
+    <string name="notification_switch">Enable SMS Notifications</string>
+    <string name="eventScreen_header">Recent Events</string>
+    <string name="itemName_text">Item Name</string>
+    <string name="itemQuantity_text">Quantity</string>
+    <string name="itemPrice_text">Price</string>
+    <string name="itemDescription_text">Description</string>
+    <string name="inventoryName_text">Inventory Name</string>
+    <string name="inventoryLocation_text">Location</string>
+    <string name="inventoryDescription_text">Description</string>
+    <string name="submitItem_button">Add Item</string>
+    <string name="submitInventory_button">Add Inventory</string>
+    <string name="inventoryOwner_Text">Owned By: %s</string>
+    <string name="inventoryUsers_text">Users: 1</string>
+    <string name="inventoryTotalItems_text">Total Items: %s</string>
+    <string name="inventoryLastUpdated_text">Last Updated: %s</string>
+    <string name="inventoryLocation_text_2">Location: %s</string>
+    <string name="inventoryEvent_text">Event</string>
+    <string name="profileFriendsCount_button">%s\nFriends</string>
+    <string name="profileInventoriesCount_button">%s\nInventories</string>
+    <string name="profileInventoriesCountSingle_button">%s\nInventory</string>
+    <string name="profileNameFiller_text">Fake Name</string>
+
+
+</resources>

@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/inventory"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_grey"
+    android:backgroundTint="@color/app_grey"
+    android:foregroundTint="@color/app_grey"
+    android:orientation="vertical"
+    tools:context=".activities.MainActivity">
+
+    <!-- CardView Edit Inventory Pop Up-->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardViewEditInventory"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:cardBackgroundColor="@color/app_blue"
+        app:cardElevation="15dp"
+        app:layout_constraintHeight_percent="0.9"
+        app:layout_constraintWidth_percent="0.978"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:cardCornerRadius="50dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageButton
+                android:id="@+id/imageButtonExitEditScreen"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="30dp"
+                android:background="@color/clear"
+                android:scaleX="1.5"
+                android:scaleY="1.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintWidth_percent="0.1"
+                app:srcCompat="@android:drawable/ic_menu_close_clear_cancel"
+                app:tint="@color/app_grey" />
+
+            <TextView
+                android:id="@+id/textViewEditInventoryScreenLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/EditInventory_text"
+                android:textAlignment="center"
+                android:textColor="@color/app_grey"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/imageButtonExitEditScreen" />
+
+            <TextView
+                android:id="@+id/textViewInventoryName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:text="@string/inventoryName_text"
+                android:textAlignment="center"
+                android:textColor="@color/app_grey"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/editTextInventoryName"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/editTextInventoryName" />
+
+            <EditText
+                android:id="@+id/editTextInventoryName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:autofillHints=""
+                android:backgroundTint="@color/app_grey"
+                android:ems="10"
+                android:hint="@string/inventoryName_text"
+                android:inputType="text"
+                android:maxLength="25"
+                android:text=""
+                android:textColor="@color/app_grey"
+                android:textColorHint="@color/grey"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/textViewInventoryName"
+                app:layout_constraintTop_toBottomOf="@id/textViewEditInventoryScreenLabel"
+                app:layout_constraintWidth_percent="0.5" />
+
+            <TextView
+                android:id="@+id/textViewInventoryLocation"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:text="@string/inventoryLocation_text"
+                android:textAlignment="center"
+                android:textColor="@color/app_grey"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/editTextInventoryLocation"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/editTextInventoryLocation" />
+
+            <EditText
+                android:id="@+id/editTextInventoryLocation"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:autofillHints=""
+                android:backgroundTint="@color/app_grey"
+                android:ems="10"
+                android:hint="@string/inventoryLocation_text"
+                android:inputType="text"
+                android:maxLength="25"
+                android:text=""
+                android:textColor="@color/app_grey"
+                android:textColorHint="@color/grey"
+                app:layout_constraintEnd_toEndOf="@id/editTextInventoryName"
+                app:layout_constraintStart_toStartOf="@id/editTextInventoryName"
+                app:layout_constraintTop_toBottomOf="@id/editTextInventoryName"
+                app:layout_constraintWidth_percent="0.5" />
+
+            <TextView
+                android:id="@+id/textViewDescription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="24dp"
+                android:text="@string/inventoryDescription_text"
+                android:textAlignment="center"
+                android:textColor="@color/app_grey"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@id/editTextInventoryDescription"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/editTextInventoryLocation" />
+
+            <EditText
+                android:id="@+id/editTextInventoryDescription"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:autofillHints=""
+                android:backgroundTint="@color/app_grey"
+                android:ems="10"
+                android:hint="@string/inventoryDescription_text"
+                android:inputType="textMultiLine"
+                android:maxLength="100"
+                android:maxLines="4"
+                android:minLines="1"
+                android:text=""
+                android:textColor="@color/app_grey"
+                android:textColorHint="@color/grey"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/textViewDescription"
+                app:layout_constraintWidth_percent="0.9" />
+
+            <Button
+                android:id="@+id/buttonSaveChanges"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="@color/app_grey"
+                android:text="@string/SaveChanges_button"
+                android:textColor="@color/app_blue"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/buttonDeleteInventory"
+                app:layout_constraintTop_toBottomOf="@+id/editTextInventoryDescription" />
+            <Button
+                android:id="@+id/buttonDeleteInventory"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="@color/red"
+                android:text="@string/DeleteInventory_button"
+                android:textColor="@color/app_grey"
+                app:layout_constraintEnd_toStartOf="@id/buttonSaveChanges"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/editTextInventoryDescription" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/textViewInventoryNameLabel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/inventoryName_text"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="@color/app_blue"
+        app:layout_constraintWidth_percent="0.95"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/textViewInventoryOwner"/>
+
+    <TextView
+        android:id="@+id/textViewInventoryOwner"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/inventoryOwner_Text"
+        android:textSize="20sp"
+        android:textColor="@color/app_blue"
+        app:layout_constraintWidth_percent="0.95"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewInventoryNameLabel"
+        app:layout_constraintBottom_toTopOf="@id/textViewInventoryTimestamp" />
+
+    <TextView
+        android:id="@+id/textViewInventoryTimestamp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/inventoryLastUpdated_text"
+        android:textColor="@color/app_blue"
+        android:textSize="20sp"
+        app:layout_constraintWidth_percent="0.95"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewInventoryOwner"
+        app:layout_constraintBottom_toTopOf="@id/textViewInventoryItemCount" />
+
+    <TextView
+        android:id="@+id/textViewInventoryItemCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/inventoryTotalItems_text"
+        android:textColor="@color/app_blue"
+        android:textSize="20sp"
+        android:layout_marginStart="10dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewInventoryTimestamp"
+        app:layout_constraintBottom_toTopOf="@id/viewVisualBarInventory" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonInventoryUserCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="20sp"
+        android:text="@string/inventoryUsers_text"
+        android:textStyle="normal"
+        android:textColor="@color/app_blue"
+        app:backgroundTint="@color/app_grey"
+        app:cornerRadius="16dp"
+        app:layout_constraintStart_toEndOf="@id/textViewInventoryItemCount"
+        app:layout_constraintEnd_toStartOf="@id/buttonEditInventory"
+        app:layout_constraintTop_toTopOf="@id/textViewInventoryItemCount"
+        app:layout_constraintBottom_toBottomOf="@id/textViewInventoryItemCount"
+        android:layout_marginTop="0dp" />
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonEditInventory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="20sp"
+        android:text="@string/edit_button"
+        android:textStyle="normal"
+        android:textColor="@color/app_grey"
+        app:backgroundTint="@color/app_blue"
+        app:cornerRadius="16dp"
+        app:layout_constraintHorizontal_bias="0.9"
+        app:layout_constraintStart_toEndOf="@id/buttonInventoryUserCount"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/textViewInventoryItemCount"
+        app:layout_constraintBottom_toBottomOf="@id/textViewInventoryItemCount"
+        android:layout_marginTop="0dp" />
+
+    <ImageButton
+        android:id="@+id/imageButtonFilters"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:background="@color/clear"
+        android:scaleX="1.5"
+        android:scaleY="1.5"
+        app:tint="@color/app_blue"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.9"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/icon_sort"/>
+
+    <View
+        android:id="@+id/viewVisualBarInventory"
+        android:layout_width="0dp"
+        android:layout_height="3dp"
+        android:layout_marginTop="10dp"
+        android:background="@color/app_blue"
+        app:layout_constraintWidth_percent="0.95"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewInventoryItemCount" />
+
+    <GridView
+        android:id="@+id/gridViewInventoryDisplay"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:numColumns="2"
+        android:verticalSpacing="20dp"
+        android:horizontalSpacing="20dp"
+        android:gravity="center"
+        tools:listitem="@layout/grid_view_inventory_item"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/viewVisualBarInventory" >
+    </GridView>
+</androidx.constraintlayout.widget.ConstraintLayout>

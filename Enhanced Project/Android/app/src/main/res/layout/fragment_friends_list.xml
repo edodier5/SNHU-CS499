@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/friends_list"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_grey"
+    android:backgroundTint="@color/app_grey"
+    android:foregroundTint="@color/app_grey"
+    android:orientation="vertical"
+    tools:context=".activities.MainActivity">
+
+    <!-- CardView Add Friend Pop Up-->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardViewSearchScreen"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:cardBackgroundColor="@color/app_blue"
+        app:cardElevation="15dp"
+        app:layout_constraintHeight_percent="0.9"
+        app:layout_constraintWidth_percent="0.978"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:cardCornerRadius="50dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageButton
+                android:id="@+id/imageButtonExitSearchScreen"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="30dp"
+                android:background="@color/clear"
+                app:tint="@color/app_grey"
+                android:scaleX="1.5"
+                android:scaleY="1.5"
+                app:layout_constraintWidth_percent="0.1"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@android:drawable/ic_menu_close_clear_cancel" />
+            <TextView
+                android:id="@+id/textViewFriendsSearchLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="70dp"
+                android:text="@string/FriendsListSearch_text"
+                android:textAlignment="center"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/app_grey"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+            <EditText
+                android:id="@+id/editTextUsername"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:hint="@string/username_text"
+                android:autofillHints=""
+                android:inputType="text"
+                android:text=""
+                android:textColor="@color/app_grey"
+                android:textColorHint="@color/grey"
+                android:backgroundTint="@color/app_grey"
+                app:layout_constraintWidth_percent="0.5"
+
+                app:layout_constraintTop_toBottomOf="@id/textViewFriendsSearchLabel"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="24dp" />
+            <Button
+                android:id="@+id/buttonAddFriend"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/app_grey"
+                android:text="@string/AddFriend_button"
+                android:textColor="@color/app_blue"
+
+                app:layout_constraintTop_toBottomOf="@id/editTextUsername"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="10dp" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/textViewFriendsListPageLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/FriendsListScreen_header"
+        android:textAlignment="center"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="@color/app_blue"
+        app:layout_constraintEnd_toStartOf="@id/imageButtonAddFriendPopUp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/viewVisualBarEvents" />
+
+    <ImageButton
+        android:id="@+id/imageButtonAddFriendPopUp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/clear"
+        android:scaleX="1.5"
+        android:scaleY="1.5"
+        app:tint="@color/app_blue"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/textViewFriendsListPageLabel"
+        app:layout_constraintTop_toTopOf="@id/textViewFriendsListPageLabel"
+        app:layout_constraintBottom_toBottomOf="@id/textViewFriendsListPageLabel"
+        app:srcCompat="@drawable/icon_plus"/>
+
+    <View
+        android:id="@+id/viewVisualBarEvents"
+        android:layout_width="0dp"
+        android:layout_height="3dp"
+        android:layout_marginTop="10dp"
+        android:background="@color/app_blue"
+        app:layout_constraintWidth_percent="0.95"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewFriendsListPageLabel" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewFriendDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:padding="5dp"
+        tools:listitem="@layout/recycler_view_friend"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/viewVisualBarEvents" />
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
