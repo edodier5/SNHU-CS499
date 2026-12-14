@@ -7,7 +7,7 @@
 
 ## Enhanced Artifacts
 
-[Android Mobile Application](https://github.com/edodier5/SNHU-CS499/tree/main/Enhanced%20Project/Android) (Software Design and Engineering, Algortithms and Data Sturctures)
+[Android Mobile Application](https://github.com/edodier5/SNHU-CS499/tree/main/Enhanced%20Project/Android) (Software Design and Engineering, Algorithms and Data Structures)
 
 [Backend Node Application](https://github.com/edodier5/SNHU-CS499/tree/main/Enhanced%20Project/Backend) (Databases)
 
